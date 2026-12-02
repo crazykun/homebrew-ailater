@@ -1,8 +1,8 @@
 cask "lscreen" do
-  version "0.15.4"
+  version "0.15.5"
   # v0.8.0 起 dmg 只出 universal2 单包（package.sh 双架构 lipo 合一），
   # 按架构拼 URL 的旧写法 404——cask 因此停在 0.6.0
-  sha256 "06ca54b4ab4c3ac7e976c13574507390c96a41a18db57b8b019e17d994e3ed2d"
+  sha256 "809e7bdee65101e5042490e7f5054f97bd1b9dee010947f34087195064f87ad1"
 
   url "https://github.com/crazykun/LaterScreen/releases/download/v#{version}/lscreen-v#{version}-universal2-apple-darwin.dmg"
   name "LaterScreen"
