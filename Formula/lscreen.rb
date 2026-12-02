@@ -1,16 +1,16 @@
 class Lscreen < Formula
   desc "Cross-platform screenshot & annotation tool (LaterScreen)"
   homepage "https://github.com/crazykun/LaterScreen"
-  version "0.15.4"
+  version "0.15.5"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/crazykun/LaterScreen/releases/download/v0.15.4/lscreen-v0.15.4-x86_64-apple-darwin.tar.gz"
-      sha256 "01511c2080649a21ba7b2273dc09fb7ad63e140beea0a0d322318ea70598968c"
+      url "https://github.com/crazykun/LaterScreen/releases/download/v0.15.5/lscreen-v0.15.5-x86_64-apple-darwin.tar.gz"
+      sha256 "f789b0c44f641139a46596537b503922cc5fdb22c62c698e9403c94e7cfff4b5"
     else
-      url "https://github.com/crazykun/LaterScreen/releases/download/v0.15.4/lscreen-v0.15.4-aarch64-apple-darwin.tar.gz"
-      sha256 "4668e6e25e7acd521a2ec33f20a1bf40a12b41701adef905107e28da064c44b8"
+      url "https://github.com/crazykun/LaterScreen/releases/download/v0.15.5/lscreen-v0.15.5-aarch64-apple-darwin.tar.gz"
+      sha256 "562ca5b3ba1ca25121e5974719b154ff3cfe4c840180940c41f3e0fc0518813b"
     end
   end
 
