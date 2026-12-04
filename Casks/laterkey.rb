@@ -1,7 +1,7 @@
 cask "laterkey" do
-  version "0.4.1"
+  version "0.4.2"
   # sha256 与 GitHub Release 的 dmg digest 一致（发布时更新）
-  sha256 "17f4959f1470bedf8c5c3e68d9758e6d8a21ab6d2309eb4748646646c5408cf1"
+  sha256 "80973e6470ccf74cb95039bcd9047feb970a3fef1b7f7b912b690307fb8ef395"
 
   url "https://github.com/ailater/LaterKey/releases/download/v#{version}/laterkey-v#{version}-universal2-apple-darwin.dmg"
   name "LaterKey"
