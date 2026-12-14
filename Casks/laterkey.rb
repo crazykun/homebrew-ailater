@@ -21,9 +21,9 @@ cask "laterkey" do
   binary "#{appdir}/LaterKey.app/Contents/MacOS/laterkey"
 
   # 自签名证书、未公证：移除隔离属性避免 Gatekeeper 提示「已损坏/无法验证开发者」
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/LaterKey.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/LaterKey.app"]
   end
 
   caveats <<~EOS

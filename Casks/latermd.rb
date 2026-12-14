@@ -34,9 +34,9 @@ cask "latermd" do
   binary "#{appdir}/LaterMD.app/Contents/MacOS/latermd"
 
   # 无签名证书路线:移除隔离属性,避免 Gatekeeper 报「已损坏,无法打开」
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/LaterMD.app"]
+  postflight_steps do
+    run "/usr/bin/xattr",
+        args: ["-dr", "com.apple.quarantine", "{{appdir}}/LaterMD.app"]
   end
 
   # 主题设置 settings.json 与文件树持久化都在该目录(theme.rs::config_dir)
