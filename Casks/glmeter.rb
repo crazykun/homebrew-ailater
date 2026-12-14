@@ -1,9 +1,9 @@
 cask "glmeter" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.2.17"
-  sha256 arm:   "c0366f9f5609fd86c89996d5e46094082fbe30ce3bd48dbc0db34619bf3c7841",
-         intel: "5c656bb1a510f22254451b6cd397d593bd1583a9ef43acdac0e7603b9a2b9df2"
+  version "0.2.18"
+  sha256 arm:   "a52b86fef77078ff654d1823f61af82119af4a8e8ce6c386ec57da11316c7e77",
+         intel: "163341b4fb6c2903ec84f3c2a1142fa118cb73d104503d0b0169f82a5dd83e6d"
 
   url "https://github.com/crazykun/GLMeter/releases/download/v#{version}/glmeter-macos-#{arch}.dmg"
   name "GLMeter"
