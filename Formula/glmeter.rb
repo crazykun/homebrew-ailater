@@ -1,7 +1,7 @@
 class Glmeter < Formula
   desc "GLM Coding Plan quota tray monitor: 5h window, reset countdown, one-click activation"
   homepage "https://github.com/crazykun/GLMeter"
-  version "0.2.17"
+  version "0.2.18"
   license "MIT"
 
   livecheck do
@@ -11,18 +11,18 @@ class Glmeter < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/crazykun/GLMeter/releases/download/v0.2.17/glmeter-macos-x86_64.tar.gz"
-      sha256 "3d7bd8526c518a1e8e52009e3c55fd7752e94ee6dac784fdaf60acd9a08ff6d9"
+      url "https://github.com/crazykun/GLMeter/releases/download/v0.2.18/glmeter-macos-x86_64.tar.gz"
+      sha256 "e2d5f28273afac8a4e281f0da9ac116ddb56cf2f2ba7f0663b784549d4e8fecb"
     else
-      url "https://github.com/crazykun/GLMeter/releases/download/v0.2.17/glmeter-macos-aarch64.tar.gz"
-      sha256 "a2b975592950f5a544d142c40b94ed803d2542d599e24fa0ed98df3cf9dc5645"
+      url "https://github.com/crazykun/GLMeter/releases/download/v0.2.18/glmeter-macos-aarch64.tar.gz"
+      sha256 "8c637bbe66d6783f7907aa5eba78ee40737cc6429aa4930170722f70d60be3c5"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/crazykun/GLMeter/releases/download/v0.2.17/glmeter-linux-x86_64.tar.gz"
-      sha256 "d2e201da6a98b9f6edd5e8ea28e3d8ffd473f52313b738107dd3e134e54a6e21"
+      url "https://github.com/crazykun/GLMeter/releases/download/v0.2.18/glmeter-linux-x86_64.tar.gz"
+      sha256 "a50452fafee4f23f21983644126eda85a5d8aef7312ad1a0f6d5b9a9d70845e7"
     else
       depends_on arch: :x86_64
     end
