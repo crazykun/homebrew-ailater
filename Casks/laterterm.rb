@@ -1,7 +1,7 @@
 cask "laterterm" do
-  version "0.2.0"
+  version "0.2.1"
   # sha256 由 auto-bump 从 GitHub Release asset digest 自动维护
-  sha256 "98d364a330162e8b537f113df13d5b6ce1c5195cfa0aaf43e1fdc872e8e871d7"
+  sha256 "3cd6b5c4fb887f6d39029e70ad4e6bbcba9cdd9171fe1e97578bc00a560506d7"
 
   url "https://github.com/ailater/LaterTerm/releases/download/v#{version}/laterterm-v#{version}-universal2-apple-darwin.dmg"
   name "LaterTerm"
