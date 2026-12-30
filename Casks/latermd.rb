@@ -8,9 +8,9 @@
 #
 
 cask "latermd" do
-  version "0.0.13"
+  version "0.0.14"
   # sha256 由 tap 仓库 auto-bump workflow 自动维护(源:Release asset digest)
-  sha256 "93658190fcb78432aef72143ccf468df25b1f149cea5de9c031f1212dc5dad95"
+  sha256 "1b831721cc0f4e15c354fd0696c74d9ee1e0b7c74fe13a46e26390ac27be6273"
 
   url "https://github.com/ailater/LaterMd/releases/download/v#{version}/latermd-v#{version}-universal2-apple-darwin.dmg"
   name "LaterMD"
